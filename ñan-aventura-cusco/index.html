@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ñan Aventura Cusco | Tours a Machu Picchu y Valle Sagrado</title>
+  <meta name="description" content="Tours en grupos pequeños a Machu Picchu, Valle Sagrado, Vinicunca y Humantay. Filtra, cotiza y reserva desde Cusco.">
+  <meta name="keywords" content="tours Cusco, Machu Picchu, Valle Sagrado, Vinicunca, trekking">
+  <link rel="icon" href="img/logo-nan-aventura.webp" type="image/webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="flex flex-col min-h-screen">
+
+  <header class="bg-andino text-white shadow-xl sticky top-0 z-40 border-b-4 border-ocre/60">
+    <div class="max-w-7xl mx-auto px-5 py-4 md:py-5 flex flex-wrap items-center justify-between gap-4">
+      <a href="index.html" class="flex items-center gap-3.5 group">
+        <div class="h-14 w-14 rounded-2xl bg-[#FAF4E8] p-1.5 flex items-center justify-center shadow-md border-2 border-ocre group-hover:scale-105 transition overflow-hidden">
+          <img src="img/logo-nan-aventura.webp" alt="Logo Ñan Aventura Cusco"
+            class="max-h-full max-w-full object-contain"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+          <svg style="display:none;" class="w-9 h-9 text-[#1F5C3F]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3 20l6.5-11 4.5 7 3-4.5L21 20H3z" />
+            <circle cx="17.5" cy="6.5" r="2" fill="#E2A93B" stroke="none" />
+          </svg>
+        </div>
+        <div>
+          <span class="block text-2xl font-extrabold tracking-tight leading-none text-white">Ñan Aventura</span>
+          <span class="text-xs font-bold uppercase tracking-widest text-[#E2A93B] mt-1 block">Cusco · Perú</span>
+        </div>
+      </a>
+
+      <button id="btn-menu-movil" type="button" aria-expanded="false" aria-controls="menu-principal"
+        class="lg:hidden px-4 py-2.5 bg-ocre-decorativo text-gray-900 rounded-xl text-base font-bold shadow">
+        Menú
+      </button>
+
+      <nav id="menu-principal" aria-label="Navegación principal" class="hidden w-full lg:flex lg:w-auto mt-3 lg:mt-0">
+        <ul class="flex flex-col lg:flex-row lg:items-center gap-2 font-semibold">
+          <li><a href="index.html" aria-current="page" class="nav-link nav-link-activo">Inicio</a></li>
+          <li><a href="nosotros.html" class="nav-link">Nosotros</a></li>
+          <li><a href="catalogo.html" class="nav-link">Tours</a></li>
+          <li><a href="galeria.html" class="nav-link">Galería</a></li>
+          <li><a href="testimonios.html" class="nav-link">Testimonios</a></li>
+          <li><a href="faq.html" class="nav-link">Preguntas</a></li>
+          <li class="lg:ml-2 mt-1 lg:mt-0">
+            <a href="contacto.html" class="btn-nav-contacto w-full lg:w-auto">
+              Contacto
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <section class="bg-hero-andino text-white py-16 md:py-24 px-5 border-b-8 border-ocre relative overflow-hidden">
+      <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+        <div>
+          <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-ocre-decorativo text-gray-900 text-xs font-extrabold uppercase tracking-wider mb-5 shadow">
+            <span>☀</span> Caminos que se sienten
+          </span>
+          <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold mb-6 leading-tight">
+            Conoce Cusco con <span class="text-[#E2A93B]">guías locales</span>
+          </h1>
+          <p class="text-lg md:text-xl mb-8 text-gray-100 leading-relaxed">
+            Tours a Machu Picchu, Valle Sagrado, Vinicunca y la laguna Humantay en grupos pequeños, tarifas claras y turismo responsable.
+          </p>
+          <div class="flex flex-wrap gap-4">
+            <a href="catalogo.html"
+              class="bg-terracota text-white font-bold py-4 px-8 rounded-full shadow-lg hover:scale-105 transition flex items-center gap-2 text-base">
+              <span>Cotizar mi viaje</span>
+              <span>→</span>
+            </a>
+            <a href="nosotros.html"
+              class="btn-outline-hero font-bold py-4 px-8 rounded-full text-base">
+              Conócenos
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <div class="p-2.5 bg-white/15 rounded-3xl backdrop-blur-sm border border-white/25 shadow-2xl">
+            <img src="img/hero-cusco.webp" alt="Panorámica de las montañas andinas y ciudadela inca en Cusco"
+              class="rounded-2xl w-full h-80 md:h-96 object-cover">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="titulo-categorias" class="max-w-7xl mx-auto px-5 py-20">
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+        <div>
+          <span class="text-sm font-extrabold uppercase tracking-widest text-terracota">Explora el destino</span>
+          <h2 id="titulo-categorias" class="text-3xl md:text-4xl font-extrabold text-andino mt-1">Nuestras categorías</h2>
+        </div>
+        <a href="catalogo.html" class="inline-flex items-center gap-2 text-base font-bold text-terracota hover:underline bg-white px-5 py-2.5 rounded-full shadow-sm border border-gray-200">
+          <span>Ver los 12 tours disponibles</span>
+          <span>→</span>
+        </a>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+        <article class="bg-white rounded-2xl shadow-lg border-t-4 border-[#1F5C3F] card-elevada overflow-hidden flex flex-col justify-between group">
+          <div>
+            <div class="relative h-44 overflow-hidden bg-gray-100">
+              <img src="img/machu-picchu-2d.webp" alt="Ciudadela inca de Machu Picchu" loading="lazy"
+                class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+              <span class="absolute top-3 left-3 w-11 h-11 rounded-xl bg-white/95 shadow-md flex items-center justify-center text-2xl">🏔️</span>
+            </div>
+            <div class="p-6 pb-2">
+              <h3 class="font-extrabold text-xl text-andino mb-2.5">Machu Picchu</h3>
+              <p class="text-base text-gray-700 leading-relaxed">Excursiones en tren de 1 y 2 días o ingreso por Camino Inca corto.</p>
+            </div>
+          </div>
+          <div class="p-6 pt-4">
+            <a href="catalogo.html?categoria=Machu%20Picchu" class="inline-flex items-center justify-between w-full px-4 py-2.5 rounded-xl bg-[#FAF4E8] text-terracota font-bold text-sm hover:bg-[#1F5C3F] hover:text-white transition">
+              <span>Ver rutas</span>
+              <span>→</span>
+            </a>
+          </div>
+        </article>
+
+        <article class="bg-white rounded-2xl shadow-lg border-t-4 border-[#E2A93B] card-elevada overflow-hidden flex flex-col justify-between group">
+          <div>
+            <div class="relative h-44 overflow-hidden bg-gray-100">
+              <img src="img/valle-sagrado-1d.webp" alt="Fortaleza y andenes en el Valle Sagrado" loading="lazy"
+                class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+              <span class="absolute top-3 left-3 w-11 h-11 rounded-xl bg-white/95 shadow-md flex items-center justify-center text-2xl">🌾</span>
+            </div>
+            <div class="p-6 pb-2">
+              <h3 class="font-extrabold text-xl text-andino mb-2.5">Valle Sagrado</h3>
+              <p class="text-base text-gray-700 leading-relaxed">Pisac, Ollantaytambo, Chinchero, Maras y las salineras de Moray.</p>
+            </div>
+          </div>
+          <div class="p-6 pt-4">
+            <a href="catalogo.html?categoria=Valle%20Sagrado" class="inline-flex items-center justify-between w-full px-4 py-2.5 rounded-xl bg-[#FAF4E8] text-terracota font-bold text-sm hover:bg-[#1F5C3F] hover:text-white transition">
+              <span>Ver rutas</span>
+              <span>→</span>
+            </a>
+          </div>
+        </article>
+
+        <article class="bg-white rounded-2xl shadow-lg border-t-4 border-[#A8441E] card-elevada overflow-hidden flex flex-col justify-between group">
+          <div>
+            <div class="relative h-44 overflow-hidden bg-gray-100">
+              <img src="img/vinicunca.webp" alt="Caminata en la montaña de colores Vinicunca" loading="lazy"
+                class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+              <span class="absolute top-3 left-3 w-11 h-11 rounded-xl bg-white/95 shadow-md flex items-center justify-center text-2xl">🥾</span>
+            </div>
+            <div class="p-6 pb-2">
+              <h3 class="font-extrabold text-xl text-andino mb-2.5">Trekking</h3>
+              <p class="text-base text-gray-700 leading-relaxed">Caminatas de alta montaña a Vinicunca, Humantay y ruta Salkantay.</p>
+            </div>
+          </div>
+          <div class="p-6 pt-4">
+            <a href="catalogo.html?categoria=Trekking" class="inline-flex items-center justify-between w-full px-4 py-2.5 rounded-xl bg-[#FAF4E8] text-terracota font-bold text-sm hover:bg-[#1F5C3F] hover:text-white transition">
+              <span>Ver rutas</span>
+              <span>→</span>
+            </a>
+          </div>
+        </article>
+
+        <article class="bg-white rounded-2xl shadow-lg border-t-4 border-[#25302B] card-elevada overflow-hidden flex flex-col justify-between group">
+          <div>
+            <div class="relative h-44 overflow-hidden bg-gray-100">
+              <img src="img/city-tour.webp" alt="Fortaleza de Sacsayhuamán en Cusco" loading="lazy"
+                class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+              <span class="absolute top-3 left-3 w-11 h-11 rounded-xl bg-white/95 shadow-md flex items-center justify-center text-2xl">🏛️</span>
+            </div>
+            <div class="p-6 pb-2">
+              <h3 class="font-extrabold text-xl text-andino mb-2.5">Cusco y alrededores</h3>
+              <p class="text-base text-gray-700 leading-relaxed">City tour arqueológico, Valle Sur y rafting en Cusipata.</p>
+            </div>
+          </div>
+          <div class="p-6 pt-4">
+            <a href="catalogo.html?categoria=Cusco%20y%20alrededores" class="inline-flex items-center justify-between w-full px-4 py-2.5 rounded-xl bg-[#FAF4E8] text-terracota font-bold text-sm hover:bg-[#1F5C3F] hover:text-white transition">
+              <span>Ver rutas</span>
+              <span>→</span>
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section aria-labelledby="titulo-elegirnos" class="bg-white py-20 px-5 border-t border-gray-200">
+      <div class="max-w-7xl mx-auto">
+        <div class="text-center max-w-3xl mx-auto mb-14">
+          <span class="text-sm font-extrabold uppercase tracking-widest text-terracota">Compromiso andino</span>
+          <h2 id="titulo-elegirnos" class="text-3xl md:text-4xl font-extrabold text-andino mt-1">¿Por qué viajar con Ñan Aventura?</h2>
+          <p class="text-gray-600 text-base md:text-lg mt-3">Diseñamos cada salida con enfoque humano, seguridad en ruta y respeto por nuestras comunidades.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div class="p-8 rounded-2xl bg-[#FAF4E8] border-l-8 border-[#1F5C3F] shadow-md card-elevada">
+            <div class="w-14 h-14 rounded-2xl bg-[#1F5C3F] text-white flex items-center justify-center text-2xl font-bold mb-5 shadow">
+              🧭
+            </div>
+            <h3 class="font-extrabold text-xl text-andino mb-3">Guías locales certificados</h3>
+            <p class="text-base text-gray-700 leading-relaxed">Nuestros guías nacieron en las comunidades del Cusco y comparten la historia viva de cada ruta.</p>
+          </div>
+
+          <div class="p-8 rounded-2xl bg-[#FAF4E8] border-l-8 border-[#E2A93B] shadow-md card-elevada">
+            <div class="w-14 h-14 rounded-2xl bg-[#E2A93B] text-gray-900 flex items-center justify-center text-2xl font-bold mb-5 shadow">
+              👥
+            </div>
+            <h3 class="font-extrabold text-xl text-andino mb-3">Grupos pequeños</h3>
+            <p class="text-base text-gray-700 leading-relaxed">Operamos salidas personalizadas para garantizar seguridad, puntualidad y respeto por el entorno.</p>
+          </div>
+
+          <div class="p-8 rounded-2xl bg-[#FAF4E8] border-l-8 border-[#A8441E] shadow-md card-elevada">
+            <div class="w-14 h-14 rounded-2xl bg-[#A8441E] text-white flex items-center justify-center text-2xl font-bold mb-5 shadow">
+              💎
+            </div>
+            <h3 class="font-extrabold text-xl text-andino mb-3">Tarifas transparentes</h3>
+            <p class="text-base text-gray-700 leading-relaxed">Cotiza al instante según adultos y niños (de 5 a 11 años con 30 % de descuento).</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-andino text-white py-10 mt-12 border-t-4 border-ocre">
+    <div class="max-w-7xl mx-auto px-5 flex flex-col md:flex-row justify-between items-center gap-4 text-sm">
+      <p class="font-semibold">Ñan Aventura Cusco · Cusco (Cercado) · Empresa ficticia con fines académicos.</p>
+      <p class="text-gray-200">
+        Ilustraciones referenciales con licencia libre (Unsplash / Pexels) · <a href="galeria.html#creditos-imagenes" class="underline hover:text-[#E2A93B]">Ver créditos</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

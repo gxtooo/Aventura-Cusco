@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto y Cotización | Ñan Aventura Cusco</title>
+  <meta name="description" content="Solicita la cotización de tu tour en Cusco, ubícanos en el Cercado del Cusco o escríbenos por WhatsApp.">
+  <meta name="keywords" content="reservar tour Cusco, cotizar Machu Picchu, contacto Ñan Aventura Cusco, oficina turismo Cusco">
+  <link rel="icon" href="img/logo-nan-aventura.webp" type="image/webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="flex flex-col min-h-screen">
+
+  <header class="bg-andino text-white shadow-xl sticky top-0 z-40 border-b-4 border-ocre/60">
+    <div class="max-w-7xl mx-auto px-5 py-4 md:py-5 flex flex-wrap items-center justify-between gap-4">
+      <a href="index.html" class="flex items-center gap-3.5 group">
+        <div class="h-14 w-14 rounded-2xl bg-[#FAF4E8] p-1.5 flex items-center justify-center shadow-md border-2 border-ocre group-hover:scale-105 transition overflow-hidden">
+          <img src="img/logo-nan-aventura.webp" alt="Logo Ñan Aventura Cusco"
+            class="max-h-full max-w-full object-contain"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+          <svg style="display:none;" class="w-9 h-9 text-[#1F5C3F]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3 20l6.5-11 4.5 7 3-4.5L21 20H3z" />
+            <circle cx="17.5" cy="6.5" r="2" fill="#E2A93B" stroke="none" />
+          </svg>
+        </div>
+        <div>
+          <span class="block text-2xl font-extrabold tracking-tight leading-none text-white">Ñan Aventura</span>
+          <span class="text-xs font-bold uppercase tracking-widest text-[#E2A93B] mt-1 block">Cusco · Perú</span>
+        </div>
+      </a>
+
+      <button id="btn-menu-movil" type="button" aria-expanded="false" aria-controls="menu-principal"
+        class="lg:hidden px-4 py-2.5 bg-ocre-decorativo text-gray-900 rounded-xl text-base font-bold shadow">
+        Menú
+      </button>
+
+      <nav id="menu-principal" aria-label="Navegación principal" class="hidden w-full lg:flex lg:w-auto mt-3 lg:mt-0">
+        <ul class="flex flex-col lg:flex-row lg:items-center gap-2 font-semibold">
+          <li><a href="index.html" class="nav-link">Inicio</a></li>
+          <li><a href="nosotros.html" class="nav-link">Nosotros</a></li>
+          <li><a href="catalogo.html" class="nav-link">Tours</a></li>
+          <li><a href="galeria.html" class="nav-link">Galería</a></li>
+          <li><a href="testimonios.html" class="nav-link">Testimonios</a></li>
+          <li><a href="faq.html" class="nav-link">Preguntas</a></li>
+          <li class="lg:ml-2 mt-1 lg:mt-0">
+            <a href="contacto.html" aria-current="page" class="btn-nav-contacto w-full lg:w-auto ring-2 ring-[#E2A93B]">
+              Contacto
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-7xl w-full mx-auto px-5 py-10">
+    <span class="text-xs font-extrabold uppercase tracking-widest text-terracota">Planifica tu ruta</span>
+    <h1 class="text-3xl md:text-4xl font-extrabold text-andino mt-1 mb-6">Solicita tu Cotización</h1>
+
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+      <section aria-labelledby="titulo-form" class="lg:col-span-2 bg-white p-6 md:p-8 rounded-2xl shadow-md border-t-4 border-ocre">
+        <h2 id="titulo-form" class="text-xl font-bold text-andino mb-4">Datos de tu viaje</h2>
+        <form id="form-cotizacion" novalidate class="space-y-4">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div>
+              <label for="nombre" class="block text-sm font-bold mb-1">Nombre completo *</label>
+              <input id="nombre" name="nombre" type="text" required minlength="3" maxlength="60"
+                pattern="[A-Za-zÁÉÍÓÚáéíóúÑñ\s]{3,60}" title="Ingresa solo letras y espacios (mínimo 3 caracteres)"
+                placeholder="Ej. Camila Rojas" class="w-full border border-gray-300 rounded-lg p-2.5">
+            </div>
+            <div>
+              <label for="correo" class="block text-sm font-bold mb-1">Correo electrónico *</label>
+              <input id="correo" name="correo" type="email" required
+                pattern="[^\s@]+@[^\s@]+\.[^\s@]{2,}" title="Ingresa un correo electrónico válido (ejemplo@dominio.com)"
+                placeholder="camila@ejemplo.com" class="w-full border border-gray-300 rounded-lg p-2.5">
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div>
+              <label for="pais" class="block text-sm font-bold mb-1">País de origen *</label>
+              <input id="pais" name="pais" type="text" required minlength="2" maxlength="40"
+                pattern="[A-Za-zÁÉÍÓÚáéíóúÑñ\s]{2,40}" title="Ingresa el nombre de tu país"
+                placeholder="Ej. Perú" class="w-full border border-gray-300 rounded-lg p-2.5">
+            </div>
+            <div>
+              <label for="tour" class="block text-sm font-bold mb-1">Tour de interés *</label>
+              <select id="tour" name="tour" required class="w-full border border-gray-300 rounded-lg p-2.5 bg-white">
+                <option value="">Selecciona un tour</option>
+                <option value="Machu Picchu 2 días / 1 noche">Machu Picchu 2 días / 1 noche</option>
+                <option value="Machu Picchu en el día (tren)">Machu Picchu en el día (tren)</option>
+                <option value="Camino corto con guía">Camino corto con guía</option>
+                <option value="Pisac, Ollantaytambo y Chinchero">Pisac, Ollantaytambo y Chinchero</option>
+                <option value="Maras, Moray y salineras">Maras, Moray y salineras</option>
+                <option value="Valle Sagrado 2 días">Valle Sagrado 2 días</option>
+                <option value="Montaña de colores (Vinicunca)">Montaña de colores (Vinicunca)</option>
+                <option value="Laguna Humantay">Laguna Humantay</option>
+                <option value="Salkantay 4 días">Salkantay 4 días</option>
+                <option value="City tour Cusco">City tour Cusco</option>
+                <option value="Tour Sur del Cusco">Tour Sur del Cusco</option>
+                <option value="Rafting en Cusipata">Rafting en Cusipata</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+            <div>
+              <label for="fecha" class="block text-sm font-bold mb-1">Fecha de viaje *</label>
+              <input id="fecha" name="fecha" type="date" required class="w-full border border-gray-300 rounded-lg p-2.5">
+            </div>
+            <div>
+              <label for="adultos" class="block text-sm font-bold mb-1">Adultos (1 a 20) *</label>
+              <input id="adultos" name="adultos" type="number" min="1" max="20" value="1" required
+                class="w-full border border-gray-300 rounded-lg p-2.5">
+            </div>
+            <div>
+              <label for="ninos" class="block text-sm font-bold mb-1">Niños 5-11 años (0 a 20)</label>
+              <input id="ninos" name="ninos" type="number" min="0" max="20" value="0" required
+                class="w-full border border-gray-300 rounded-lg p-2.5">
+            </div>
+          </div>
+
+          <!-- Resumen dinámico de presupuesto estimado -->
+          <div id="resumen-tarifa-contacto" aria-live="polite"
+            class="hidden p-4 rounded-xl bg-[#FAF4E8] border-l-4 border-ocre flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <span class="block text-xs font-extrabold uppercase tracking-wider text-andino">Presupuesto estimado en vivo</span>
+              <p id="resumen-tarifa-detalle" class="text-sm text-gray-700"></p>
+            </div>
+            <div class="text-right">
+              <span id="resumen-tarifa-usd" class="block text-xl font-extrabold text-terracota"></span>
+              <span id="resumen-tarifa-pen" class="text-xs font-bold text-gray-600"></span>
+            </div>
+          </div>
+
+          <div>
+            <label for="mensaje" class="block text-sm font-bold mb-1">Mensaje o consultas adicionales</label>
+            <textarea id="mensaje" name="mensaje" rows="3" placeholder="Indícanos preferencias de idioma o alojamiento..."
+              class="w-full border border-gray-300 rounded-lg p-2.5"></textarea>
+          </div>
+
+          <button type="submit" class="bg-terracota text-white font-bold py-3.5 px-7 rounded-full shadow-md hover:scale-105 transition">
+            Enviar solicitud de cotización
+          </button>
+
+          <div id="mensaje-estado" role="alert" tabindex="-1" aria-live="assertive"></div>
+        </form>
+      </section>
+
+      <aside class="space-y-6">
+        <div class="bg-white p-6 rounded-2xl shadow-md border-l-4 border-[#1F5C3F]">
+          <h2 class="text-xl font-bold text-andino mb-3">Oficina en Cusco</h2>
+          <p class="text-sm text-gray-700 mb-2"><strong>Dirección (ficticia):</strong> Calle Plateros 345, Cercado, Cusco</p>
+          <p class="text-sm text-gray-700 mb-4"><strong>Horario:</strong> Lunes a sábado de 8:00 a. m. a 7:00 p. m.</p>
+          <a href="https://wa.me/51900000000?text=Hola%20%C3%91an%20Aventura%20Cusco,%20quisiera%20cotizar%20un%20tour"
+            target="_blank" rel="noopener noreferrer"
+            class="block text-center bg-andino text-white font-bold py-2.5 px-4 rounded-full shadow hover:opacity-90 transition">
+            Escribir por WhatsApp (Demo)
+          </a>
+        </div>
+
+        <figure class="bg-white p-4 rounded-2xl shadow-md">
+          <img src="img/gal-plaza-cusco.webp" alt="Vista referencial del centro histórico de Cusco cerca de nuestra oficina"
+            loading="lazy" class="w-full h-44 object-cover rounded-xl mb-2">
+          <figcaption class="text-xs text-gray-600">
+            Referencia visual del centro histórico de Cusco. Imagen de ejemplo con licencia libre.
+          </figcaption>
+        </figure>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="bg-andino text-white py-10 mt-12 border-t-4 border-ocre">
+    <div class="max-w-7xl mx-auto px-5 flex flex-col md:flex-row justify-between items-center gap-4 text-sm">
+      <p class="font-semibold">Ñan Aventura Cusco · Cusco (Cercado) · Empresa ficticia con fines académicos.</p>
+      <p class="text-gray-200">
+        Ilustraciones referenciales con licencia libre (Unsplash / Pexels) · <a href="galeria.html#creditos-imagenes" class="underline hover:text-[#E2A93B]">Ver créditos</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/validacion.js"></script>
+</body>
+</html>

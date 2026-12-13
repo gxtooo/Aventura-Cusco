@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galería de Rutas y Destinos | Ñan Aventura Cusco</title>
+  <meta name="description" content="Explora fotografías de Machu Picchu, Valle Sagrado, Moray, Vinicunca, Humantay y el Camino Inca.">
+  <meta name="keywords" content="fotos Machu Picchu, galería Cusco, Valle Sagrado, Moray, Humantay, Camino Inca">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="flex flex-col min-h-screen">
+
+  <header class="bg-andino text-white shadow-xl sticky top-0 z-40 border-b-4 border-ocre/60">
+    <div class="max-w-7xl mx-auto px-5 py-4 md:py-5 flex flex-wrap items-center justify-between gap-4">
+      <a href="index.html" class="flex items-center gap-3.5 group">
+        <div class="h-14 w-14 rounded-2xl bg-[#FAF4E8] p-1.5 flex items-center justify-center shadow-md border-2 border-ocre group-hover:scale-105 transition overflow-hidden">
+          <img src="img/logo-nan-aventura.webp" alt="Logo Ñan Aventura Cusco"
+            class="max-h-full max-w-full object-contain"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+          <svg style="display:none;" class="w-9 h-9 text-[#1F5C3F]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3 20l6.5-11 4.5 7 3-4.5L21 20H3z" />
+            <circle cx="17.5" cy="6.5" r="2" fill="#E2A93B" stroke="none" />
+          </svg>
+        </div>
+        <div>
+          <span class="block text-2xl font-extrabold tracking-tight leading-none text-white">Ñan Aventura</span>
+          <span class="text-xs font-bold uppercase tracking-widest text-[#E2A93B] mt-1 block">Cusco · Perú</span>
+        </div>
+      </a>
+
+      <button id="btn-menu-movil" type="button" aria-expanded="false" aria-controls="menu-principal"
+        class="lg:hidden px-4 py-2.5 bg-ocre-decorativo text-gray-900 rounded-xl text-base font-bold shadow">
+        Menú
+      </button>
+
+      <nav id="menu-principal" aria-label="Navegación principal" class="hidden w-full lg:flex lg:w-auto mt-3 lg:mt-0">
+        <ul class="flex flex-col lg:flex-row lg:items-center gap-2 font-semibold">
+          <li><a href="index.html" class="nav-link">Inicio</a></li>
+          <li><a href="nosotros.html" class="nav-link">Nosotros</a></li>
+          <li><a href="catalogo.html" class="nav-link">Tours</a></li>
+          <li><a href="galeria.html" aria-current="page" class="nav-link nav-link-activo">Galería</a></li>
+          <li><a href="testimonios.html" class="nav-link">Testimonios</a></li>
+          <li><a href="faq.html" class="nav-link">Preguntas</a></li>
+          <li class="lg:ml-2 mt-1 lg:mt-0">
+            <a href="contacto.html" class="btn-nav-contacto w-full lg:w-auto">
+              Contacto
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-6xl w-full mx-auto px-4 py-10">
+    <span class="text-xs font-extrabold uppercase tracking-widest text-terracota">Postales del Cusco</span>
+    <h1 class="text-3xl md:text-4xl font-extrabold text-andino mt-1 mb-2">Galería de Rutas y Destinos</h1>
+    <p class="text-gray-700 mb-8">Haz clic o presiona Enter sobre cualquier fotografía para ampliarla.</p>
+
+    <section aria-label="Mosaico fotográfico" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+      <button type="button" data-lightbox-src="img/gal-machu-picchu.webp" data-lightbox-alt="Machu Picchu al amanecer entre montañas nubosas"
+        class="group relative overflow-hidden rounded-xl shadow-md bg-white text-left card-elevada border-b-4 border-[#1F5C3F]">
+        <img src="img/gal-machu-picchu.webp" alt="Machu Picchu al amanecer entre montañas nubosas" loading="lazy" class="w-full h-52 object-cover group-hover:scale-105 transition">
+        <span class="block p-3.5 font-bold text-sm text-andino">1. Machu Picchu al amanecer</span>
+      </button>
+
+      <button type="button" data-lightbox-src="img/gal-valle-sagrado.webp" data-lightbox-alt="Panorámica del Valle Sagrado de los Incas y río Urubamba"
+        class="group relative overflow-hidden rounded-xl shadow-md bg-white text-left card-elevada border-b-4 border-[#E2A93B]">
+        <img src="img/gal-valle-sagrado.webp" alt="Panorámica del Valle Sagrado de los Incas y río Urubamba" loading="lazy" class="w-full h-52 object-cover group-hover:scale-105 transition">
+        <span class="block p-3.5 font-bold text-sm text-andino">2. Valle Sagrado</span>
+      </button>
+
+      <button type="button" data-lightbox-src="img/gal-moray.webp" data-lightbox-alt="Terrazas agrícolas circulares de Moray en Cusco"
+        class="group relative overflow-hidden rounded-xl shadow-md bg-white text-left card-elevada border-b-4 border-[#A8441E]">
+        <img src="img/gal-moray.webp" alt="Terrazas agrícolas circulares de Moray en Cusco" loading="lazy" class="w-full h-52 object-cover group-hover:scale-105 transition">
+        <span class="block p-3.5 font-bold text-sm text-andino">3. Terrazas de Moray</span>
+      </button>
+
+      <button type="button" data-lightbox-src="img/gal-vinicunca.webp" data-lightbox-alt="Sendero hacia la Montaña de colores Vinicunca"
+        class="group relative overflow-hidden rounded-xl shadow-md bg-white text-left card-elevada border-b-4 border-[#1F5C3F]">
+        <img src="img/gal-vinicunca.webp" alt="Sendero hacia la Montaña de colores Vinicunca" loading="lazy" class="w-full h-52 object-cover group-hover:scale-105 transition">
+        <span class="block p-3.5 font-bold text-sm text-andino">4. Montaña de colores</span>
+      </button>
+
+      <button type="button" data-lightbox-src="img/gal-humantay.webp" data-lightbox-alt="Laguna Humantay de color turquesa junto al nevado"
+        class="group relative overflow-hidden rounded-xl shadow-md bg-white text-left card-elevada border-b-4 border-[#E2A93B]">
+        <img src="img/gal-humantay.webp" alt="Laguna Humantay de color turquesa junto al nevado" loading="lazy" class="w-full h-52 object-cover group-hover:scale-105 transition">
+        <span class="block p-3.5 font-bold text-sm text-andino">5. Laguna Humantay</span>
+      </button>
+
+      <button type="button" data-lightbox-src="img/gal-plaza-cusco.webp" data-lightbox-alt="Arquitectura colonial e inca en la Plaza de Armas del Cusco"
+        class="group relative overflow-hidden rounded-xl shadow-md bg-white text-left card-elevada border-b-4 border-[#A8441E]">
+        <img src="img/gal-plaza-cusco.webp" alt="Arquitectura colonial e inca en la Plaza de Armas del Cusco" loading="lazy" class="w-full h-52 object-cover group-hover:scale-105 transition">
+        <span class="block p-3.5 font-bold text-sm text-andino">6. Plaza de Armas del Cusco</span>
+      </button>
+
+      <button type="button" data-lightbox-src="img/gal-guia-local.webp" data-lightbox-alt="Guía local explicando la ruta en un mirador andino"
+        class="group relative overflow-hidden rounded-xl shadow-md bg-white text-left card-elevada border-b-4 border-[#1F5C3F]">
+        <img src="img/gal-guia-local.webp" alt="Guía local explicando la ruta en un mirador andino" loading="lazy" class="w-full h-52 object-cover group-hover:scale-105 transition">
+        <span class="block p-3.5 font-bold text-sm text-andino">7. Guía local</span>
+      </button>
+
+      <button type="button" data-lightbox-src="img/gal-camino-inca.webp" data-lightbox-alt="Escalinatas de piedra originales del Camino Inca"
+        class="group relative overflow-hidden rounded-xl shadow-md bg-white text-left card-elevada border-b-4 border-[#E2A93B]">
+        <img src="img/gal-camino-inca.webp" alt="Escalinatas de piedra originales del Camino Inca" loading="lazy" class="w-full h-52 object-cover group-hover:scale-105 transition">
+        <span class="block p-3.5 font-bold text-sm text-andino">8. Camino inca</span>
+      </button>
+    </section>
+
+    <section id="creditos-imagenes" aria-labelledby="titulo-creditos" class="mt-12 bg-white p-6 rounded-2xl shadow-sm border-l-4 border-ocre">
+      <h2 id="titulo-creditos" class="text-lg font-bold text-andino mb-2">Créditos y Licencias de Imágenes</h2>
+      <p class="text-sm text-gray-700">
+        Las fotografías utilizadas en el catálogo, la página de inicio y esta galería son <strong>ilustraciones de referencia</strong> obtenidas de bancos de imágenes de dominio público y licencia libre (<strong>Unsplash</strong> y <strong>Pexels</strong>) bajo licencia gratuita para uso académico sin atribución comercial obligatoria, optimizadas en formato WebP. El logotipo institucional de <em>Ñan Aventura Cusco</em> fue generado mediante inteligencia artificial como ilustración original para este proyecto académico.
+      </p>
+    </section>
+  </main>
+
+  <div id="lightbox-modal" role="dialog" aria-modal="true" aria-label="Vista ampliada de fotografía"
+    class="hidden fixed inset-0 bg-black/80 z-50 flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-3xl w-full p-5 relative shadow-2xl">
+      <button id="lightbox-close" type="button"
+        class="bg-terracota text-white font-bold px-4 py-2 rounded-full mb-3 float-right shadow">
+        Cerrar (Esc)
+      </button>
+      <img id="lightbox-img" src="" alt="" class="w-full max-h-[70vh] object-contain rounded-xl clear-both">
+      <p id="lightbox-caption" class="mt-3 font-bold text-center text-andino"></p>
+    </div>
+  </div>
+
+  <footer class="bg-andino text-white py-8 mt-12 border-t-4 border-ocre">
+    <div class="max-w-6xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center gap-4 text-sm">
+      <p class="font-semibold">Ñan Aventura Cusco · Cusco (Cercado) · Empresa ficticia con fines académicos.</p>
+      <p class="text-gray-200">
+        Ilustraciones referenciales con licencia libre (Unsplash / Pexels) · <a href="galeria.html#creditos-imagenes" class="underline hover:text-[#E2A93B]">Ver créditos</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

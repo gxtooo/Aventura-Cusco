@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catálogo de Tours y Cotizador | Ñan Aventura Cusco</title>
+  <meta name="description" content="Filtra tours por categoría, duración y dificultad en Cusco. Cotiza tu viaje a Machu Picchu, Valle Sagrado y Vinicunca para adultos y niños.">
+  <meta name="keywords" content="tours Cusco, Machu Picchu, Valle Sagrado, Vinicunca, trekking, cotizador tours">
+  <link rel="icon" href="img/logo-nan-aventura.webp" type="image/webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="flex flex-col min-h-screen">
+
+  <header class="bg-andino text-white shadow-xl sticky top-0 z-40 border-b-4 border-ocre/60">
+    <div class="max-w-7xl mx-auto px-5 py-4 md:py-5 flex flex-wrap items-center justify-between gap-4">
+      <a href="index.html" class="flex items-center gap-3.5 group">
+        <div class="h-14 w-14 rounded-2xl bg-[#FAF4E8] p-1.5 flex items-center justify-center shadow-md border-2 border-ocre group-hover:scale-105 transition overflow-hidden">
+          <img src="img/logo-nan-aventura.webp" alt="Logo Ñan Aventura Cusco"
+            class="max-h-full max-w-full object-contain"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+          <svg style="display:none;" class="w-9 h-9 text-[#1F5C3F]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3 20l6.5-11 4.5 7 3-4.5L21 20H3z" />
+            <circle cx="17.5" cy="6.5" r="2" fill="#E2A93B" stroke="none" />
+          </svg>
+        </div>
+        <div>
+          <span class="block text-2xl font-extrabold tracking-tight leading-none text-white">Ñan Aventura</span>
+          <span class="text-xs font-bold uppercase tracking-widest text-[#E2A93B] mt-1 block">Cusco · Perú</span>
+        </div>
+      </a>
+
+      <button id="btn-menu-movil" type="button" aria-expanded="false" aria-controls="menu-principal"
+        class="lg:hidden px-4 py-2.5 bg-ocre-decorativo text-gray-900 rounded-xl text-base font-bold shadow">
+        Menú
+      </button>
+
+      <nav id="menu-principal" aria-label="Navegación principal" class="hidden w-full lg:flex lg:w-auto mt-3 lg:mt-0">
+        <ul class="flex flex-col lg:flex-row lg:items-center gap-2 font-semibold">
+          <li><a href="index.html" class="nav-link">Inicio</a></li>
+          <li><a href="nosotros.html" class="nav-link">Nosotros</a></li>
+          <li><a href="catalogo.html" aria-current="page" class="nav-link nav-link-activo">Tours</a></li>
+          <li><a href="galeria.html" class="nav-link">Galería</a></li>
+          <li><a href="testimonios.html" class="nav-link">Testimonios</a></li>
+          <li><a href="faq.html" class="nav-link">Preguntas</a></li>
+          <li class="lg:ml-2 mt-1 lg:mt-0">
+            <a href="contacto.html" class="btn-nav-contacto w-full lg:w-auto">
+              Contacto
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-7xl w-full mx-auto px-5 py-10">
+    <section aria-labelledby="titulo-catalogo" class="mb-8">
+      <span class="inline-block px-3 py-1 rounded-full bg-ocre-decorativo text-gray-900 text-xs font-extrabold uppercase tracking-wider mb-2">
+        Caminos que se sienten
+      </span>
+      <h1 id="titulo-catalogo" class="text-3xl md:text-4xl font-extrabold text-andino mb-2">
+        Tours en Cusco y Cotizador por Personas
+      </h1>
+      <p class="text-gray-700">
+        Filtra por destino, busca por palabra clave, revisa el itinerario y calcula el total en dólares o soles. Los niños de 5 a 11 años pagan el <strong>70 %</strong>.
+      </p>
+    </section>
+
+    <section aria-label="Filtros y cotizador de tours" class="bg-white p-6 rounded-2xl shadow-md border-t-4 border-ocre mb-8 space-y-4">
+      <!-- Fila 1: Buscador, Ordenar y Moneda -->
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-4">
+        <div class="md:col-span-2">
+          <label for="buscador-tours" class="block text-sm font-bold mb-1">Buscar ruta o destino</label>
+          <input id="buscador-tours" type="search" placeholder="Ej. tren, laguna, salineras, Salkantay..."
+            class="w-full border border-gray-300 rounded-lg p-2.5 bg-white">
+        </div>
+
+        <div>
+          <label for="ordenar-tours" class="block text-sm font-bold mb-1">Ordenar por</label>
+          <select id="ordenar-tours" class="w-full border border-gray-300 rounded-lg p-2.5 bg-white">
+            <option value="destacados">Recomendados</option>
+            <option value="precio-asc">Precio: menor a mayor</option>
+            <option value="precio-desc">Precio: mayor a menor</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="selector-moneda" class="block text-sm font-bold mb-1">Moneda referencial</label>
+          <select id="selector-moneda" class="w-full border border-gray-300 rounded-lg p-2.5 bg-[#FAF4E8] font-bold text-andino">
+            <option value="USD">USD ($) · Dólares</option>
+            <option value="PEN">PEN (S/) · Soles (T.C. 3.75)</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Fila 2: Filtros y Pasajeros -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4 pt-2 border-t border-gray-100">
+        <div>
+          <label for="filtro-categoria" class="block text-sm font-bold mb-1">Categoría</label>
+          <select id="filtro-categoria" class="w-full border border-gray-300 rounded-lg p-2.5 bg-white">
+            <option value="">Todas las categorías</option>
+            <option value="Machu Picchu">Machu Picchu</option>
+            <option value="Valle Sagrado">Valle Sagrado</option>
+            <option value="Trekking">Trekking</option>
+            <option value="Cusco y alrededores">Cusco y alrededores</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="filtro-duracion" class="block text-sm font-bold mb-1">Duración</label>
+          <select id="filtro-duracion" class="w-full border border-gray-300 rounded-lg p-2.5 bg-white">
+            <option value="">Cualquier duración</option>
+            <option value="Medio día">Medio día</option>
+            <option value="1 día">1 día</option>
+            <option value="2 días">2 días</option>
+            <option value="4 días">4 días</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="filtro-dificultad" class="block text-sm font-bold mb-1">Dificultad</label>
+          <select id="filtro-dificultad" class="w-full border border-gray-300 rounded-lg p-2.5 bg-white">
+            <option value="">Todas las dificultades</option>
+            <option value="Baja">Baja</option>
+            <option value="Moderada">Moderada</option>
+            <option value="Alta">Alta</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="cotizador-adultos" class="block text-sm font-bold mb-1">Adultos (100 %)</label>
+          <input id="cotizador-adultos" type="number" min="1" max="20" value="1"
+            class="w-full border border-gray-300 rounded-lg p-2.5">
+        </div>
+
+        <div>
+          <label for="cotizador-ninos" class="block text-sm font-bold mb-1">Niños 5-11 años (70 %)</label>
+          <input id="cotizador-ninos" type="number" min="0" max="20" value="0"
+            class="w-full border border-gray-300 rounded-lg p-2.5">
+        </div>
+      </div>
+
+      <div class="pt-3 border-t flex flex-wrap items-center justify-between gap-4">
+        <p id="contador-resultados" aria-live="polite" class="font-bold text-andino text-sm">
+          Cargando tours...
+        </p>
+        <button id="btn-limpiar-filtros" type="button"
+          class="text-sm font-bold text-terracota hover:underline">
+          Restablecer filtros y personas
+        </button>
+      </div>
+    </section>
+
+    <section aria-label="Listado de tours disponibles">
+      <div id="lista-tours" class="grid-tours"></div>
+    </section>
+  </main>
+
+  <!-- Modal de Itinerario y Detalles del Tour -->
+  <div id="modal-itinerario" role="dialog" aria-modal="true" aria-labelledby="modal-itinerario-titulo"
+    class="hidden fixed inset-0 bg-black/75 z-50 flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-xl w-full p-6 md:p-7 relative shadow-2xl border-t-8 border-ocre">
+      <div class="flex items-start justify-between gap-4 mb-4">
+        <div>
+          <span id="modal-itinerario-cat" class="inline-block px-3 py-1 rounded-full bg-[#1F5C3F] text-white text-xs font-bold mb-2"></span>
+          <h2 id="modal-itinerario-titulo" class="text-2xl font-extrabold text-andino"></h2>
+        </div>
+        <button id="modal-itinerario-cerrar" type="button"
+          class="px-3.5 py-1.5 rounded-full bg-gray-200 hover:bg-gray-300 text-gray-800 font-bold text-sm">
+          Cerrar ✕
+        </button>
+      </div>
+
+      <div class="grid grid-cols-2 gap-3 mb-4 text-sm bg-[#FAF4E8] p-3.5 rounded-xl border border-ocre/40">
+        <div>
+          <span class="block text-xs font-bold uppercase text-gray-500">Salida desde Cusco</span>
+          <strong id="modal-itinerario-salida" class="text-andino"></strong>
+        </div>
+        <div>
+          <span class="block text-xs font-bold uppercase text-gray-500">Altitud máxima</span>
+          <strong id="modal-itinerario-altitud" class="text-andino"></strong>
+        </div>
+      </div>
+
+      <div class="space-y-3 text-sm text-gray-700 mb-6">
+        <div>
+          <h3 class="font-bold text-andino text-base mb-1">Resumen del recorrido</h3>
+          <p id="modal-itinerario-desc" class="leading-relaxed"></p>
+        </div>
+        <div>
+          <h3 class="font-bold text-andino text-base mb-1">¿Qué incluye?</h3>
+          <ul id="modal-itinerario-incluye" class="list-disc pl-5 space-y-1"></ul>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap justify-end gap-3 pt-3 border-t">
+        <a id="modal-itinerario-cotizar" href="contacto.html"
+          class="bg-terracota text-white font-bold py-2.5 px-6 rounded-full shadow hover:opacity-95 transition text-sm">
+          Cotizar este tour →
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <footer class="bg-andino text-white py-10 mt-12 border-t-4 border-ocre">
+    <div class="max-w-7xl mx-auto px-5 flex flex-col md:flex-row justify-between items-center gap-4 text-sm">
+      <p class="font-semibold">Ñan Aventura Cusco · Cusco (Cercado) · Empresa ficticia con fines académicos.</p>
+      <p class="text-gray-200">
+        Ilustraciones referenciales con licencia libre (Unsplash / Pexels) · <a href="galeria.html#creditos-imagenes" class="underline hover:text-[#E2A93B]">Ver créditos</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/cotizador.js"></script>
+</body>
+</html>
